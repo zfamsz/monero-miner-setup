@@ -1,0 +1,24 @@
+# Template systemd untuk XMRig — OPSIONAL, hanya untuk mesin Linux yang nyala 24 jam.
+# Cara pakai:
+#   1. Sesuaikan User= dengan username di mesin itu.
+#   2. Pastikan folder ~/xmrig berisi binary xmrig + config.json (wallet sudah diisi).
+#   3. sudo cp xmrig.service /etc/systemd/system/xmrig.service
+#      sudo systemctl daemon-reload
+#      sudo systemctl enable --now xmrig
+#   4. Cek log: journalctl -u xmrig -f
+[Unit]
+Description=Monero CPU miner (XMRig)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=REPLACE_WITH_USERNAME
+WorkingDirectory=%h/xmrig
+ExecStart=%h/xmrig/xmrig --config=%h/xmrig/config.json
+Restart=on-failure
+RestartSec=30
+Nice=10
+
+[Install]
+WantedBy=multi-user.target
