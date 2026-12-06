@@ -36,7 +36,7 @@ Artinya: **mining CPU itu receh, bukan penghasilan.** Desktop kelas atas pun cum
 
 ## Cara pakai (nanti, saat ada mesin)
 
-1. Isi alamat wallet Monero kamu di `config.json` (ganti `YOUR_MONERO_WALLET_ADDRESS`).
+1. Isi wallet Monero di `config.json`.
 2. Jalankan di mesin Linux:
    ```bash
    ./install-xmrig.sh
