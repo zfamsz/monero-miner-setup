@@ -2,7 +2,7 @@
 
 Disiapkan 28 Nov 2026. **Belum dijalankan, belum ada wallet.** Ini paket siap pakai untuk nanti, saat ada mesin yang layak.
 
-## Hitungan jujur dulu (28 Nov 2026)
+## Hitungan relatif (28 Nov 2026)
 
 - Harga XMR: **~$430** (CoinMarketCap $430,71; kisaran sumber lain $404–$447).
 - Network hashrate: **~6,1–6,27 GH/s**.
@@ -34,7 +34,7 @@ Artinya: **mining CPU itu receh, bukan penghasilan.** Desktop kelas atas pun cum
 | `xmrig.service` | Template systemd (opsional, untuk mesin yang nyala 24 jam) |
 | `README.md` | File ini |
 
-## Cara pakai (nanti, saat ada mesin)
+## Cara penggunaan
 
 1. Isi wallet Monero di `config.json`.
 2. Jalankan di mesin Linux:
