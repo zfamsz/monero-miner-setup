@@ -36,14 +36,12 @@ Artinya: **mining CPU itu receh, bukan penghasilan.** Desktop kelas atas pun cum
 
 ## Cara pakai (nanti, saat ada mesin)
 
-1. **Bikin wallet Monero dulu.** Alamat Monero diawali huruf `4` (panjang 95 karakter). Bukan alamat `0xD31B` — itu alamat EVM, tidak bisa dipakai di sini. Pilihan: Cake Wallet (di HP) atau Feather Wallet (di desktop). Simpan seed phrase baik-baik, jangan dibagikan ke siapa pun.
-2. **Isi alamat wallet ke `config.json`:** ganti `YOUR_MONERO_WALLET_ADDRESS` dengan alamat Monero kamu. Jangan ubah yang lain kalau tidak paham.
-3. **Jalankan di mesin Linux:**
+1. Isi alamat wallet Monero kamu di `config.json` (ganti `YOUR_MONERO_WALLET_ADDRESS`).
+2. Jalankan di mesin Linux:
    ```bash
    ./install-xmrig.sh
    ./start-mining.sh
    ```
-4. Cek statistik di dashboard pool (SupportXMR) dengan alamat wallet kamu. Payout masuk ke wallet setelah mencapai ambang payout pool — di hashrate kecil bisa berminggu-minggu, jadi sabar.
 
 ## Peringatan — baca sebelum jalan
 
